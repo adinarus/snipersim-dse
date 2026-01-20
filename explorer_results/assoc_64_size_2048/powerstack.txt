@@ -1,0 +1,17 @@
+                     Power     Energy    Energy %
+  core-core         3.65 W     1.87 mJ      9.18%
+  core-ifetch       0.81 W     0.41 mJ      2.04%
+  core-int          0.73 W     0.38 mJ      1.85%
+  core-fp           0.85 W     0.43 mJ      2.14%
+  core-mem          1.17 W     0.60 mJ      2.94%
+  core-other        1.00 W     0.51 mJ      2.53%
+  icache            0.51 W     0.26 mJ      1.28%
+  dcache           22.33 W    11.43 mJ     56.18%
+  l2                0.42 W     0.21 mJ      1.06%
+  l3                3.38 W     1.73 mJ      8.50%
+  dram              4.53 W     2.32 mJ     11.41%
+  other             0.35 W     0.18 mJ      0.89%
+
+  core              8.22 W     4.20 mJ     20.67%
+  cache            26.64 W    13.63 mJ     67.03%
+  total            39.74 W    20.34 mJ    100.00%

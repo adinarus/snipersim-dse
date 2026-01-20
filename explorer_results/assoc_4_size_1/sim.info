@@ -1,0 +1,75 @@
+{'cmdline': ['/home/vboxuser/snipersim/run-sniper',
+             '--power',
+             '-v',
+             '-n',
+             '1',
+             '-c',
+             '/home/vboxuser/snipersim/config/gainestown.cfg',
+             '-c',
+             'perf_model/l1_dcache/associativity=4',
+             '-c',
+             'perf_model/l1_dcache/cache_size=1',
+             '-d',
+             '/home/vboxuser/simulations/snipersim-dse/explorer_results/assoc_4_size_1',
+             '--roi',
+             '--',
+             '/home/vboxuser/snipersim/test/fft/fft',
+             '-p',
+             '1'],
+ 'git_revision': '2fcab91275d3e2829a1c2f13ba2983fe12ec9d29',
+ 'host': 'ubuntu24',
+ 'pin_version': 'unknown',
+ 'rusage': (1.313429,
+            2.047842,
+            134576,
+            0,
+            0,
+            0,
+            20852,
+            0,
+            0,
+            0,
+            144,
+            0,
+            0,
+            0,
+            8667,
+            4003),
+ 'snipercmd': ['bash',
+               '-c',
+               '/home/vboxuser/snipersim/lib/sniper -c '
+               '/home/vboxuser/snipersim/config/base.cfg '
+               '--general/total_cores=1 '
+               '--general/output_dir=/home/vboxuser/simulations/snipersim-dse/explorer_results/assoc_4_size_1 '
+               '--config=/home/vboxuser/snipersim/config/nehalem.cfg '
+               '--config=/home/vboxuser/snipersim/config/gainestown.cfg '
+               '--perf_model/l1_dcache/associativity=4 '
+               '--perf_model/l1_dcache/cache_size=1 -g --general/magic=true -g '
+               '--traceinput/stop_with_first_app=true -g '
+               '--traceinput/restart_apps=false -g '
+               '--traceinput/stop_with_first_app=false -g '
+               '--traceinput/enabled=true -g '
+               '--traceinput/emulate_syscalls=true -g --traceinput/num_apps=1 '
+               '-g --traceinput/trace_prefix=/tmp/tmp55jdpr66/run_benchmarks'],
+ 't_elapsed': 8.333304643630981,
+ 't_start': 1768759155.584134,
+ 'tracecmds': [['/home/vboxuser/snipersim/record-trace',
+                '-o',
+                '/tmp/tmp55jdpr66/run_benchmarks',
+                '-v',
+                '--sde-arch=future',
+                '--roi',
+                '-e',
+                '1',
+                '-s',
+                '0',
+                '-r',
+                '1',
+                '--follow',
+                '--routine-tracing',
+                '--',
+                '/home/vboxuser/snipersim/test/fft/fft',
+                '-p',
+                '1']],
+ 'user': 'vboxuser',
+ 'vmem': 378093568}

@@ -1,0 +1,1 @@
+0          [79690]  [  ]  [cache_cntlr.h       : 118]  *ERROR* Invalid cache configuration: size(1 Kb) != sets(0) * associativity(32) * block_size(64)
